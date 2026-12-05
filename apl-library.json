@@ -1,0 +1,20 @@
+{
+  "name": "hydra_optuna_sweeper",
+  "package": "hydra-optuna-sweeper",
+  "version": "1.0.0",
+  "title": "مكتبة hydra_optuna_sweeper — مكتبة hydra_plugins للغة APL للغة APL",
+  "description": "مكتبة hydra_plugins للغة APL. كلمات عربية للغة APL تلف حزمة hydra_plugins.",
+  "entry": "hydra_optuna_sweeper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hydra-optuna-sweeper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hydra_optuna_sweeper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hydra_optuna_sweeper"
+}
